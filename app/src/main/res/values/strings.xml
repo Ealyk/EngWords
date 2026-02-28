@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name" translatable="false">Translater</string>
+    <string name="galaxy_title" translatable="false">Galaxy</string>
+    <string name="_1" translatable="false">1</string>
+    <string name="broke" translatable="false">Сломать</string>
+    <string name="close_image_button" translatable="false">close image button</string>
+    <string name="button_skip">Skip</string>
+    <string name="correct_answer_icon" translatable="false">Correct answer icon</string>
+    <string name="button_wrong_continue">Continue</string>
+    <string name="title_wrong">Incorrect</string>
+    <string name="wrong_answer_icon" translatable="false">Wrong answer icon</string>
+    <string name="button_correct_continue">Continue</string>
+    <string name="title_correct">Correct!</string>
+    <string name="_2" translatable="false">2</string>
+    <string name="sleep" translatable="false">Сон</string>
+    <string name="_3" translatable="false">3</string>
+    <string name="galaxy" translatable="false">Галактика</string>
+    <string name="_4" translatable="false">4</string>
+    <string name="iron" translatable="false">Утюг</string>
+</resources>
